@@ -7,7 +7,7 @@
 ### ~8ball `<question>`
 Asks the 8ball a question, and gives you the result.
 
-### ~user `<user> (*)`
+### ~user `<user>*`
 If you specify a user, the bot will provide the specified users information, (*) if you do not specify a user the bot will provide your information.
 
 ### ~guild
