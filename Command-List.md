@@ -2,11 +2,11 @@
 
 Here are the current modules (click these instead of scrolling the whole page)
 
-=> [Chat](https://github.com/ImPhantom/XDB/wiki/Command-List#chat)
-=> [Moderation](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)
-=> [Todo Lists](https://github.com/ImPhantom/XDB/wiki/Command-List)
-=> [Reputation](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)
-=> [Moderation](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)
+* **[Chat](https://github.com/ImPhantom/XDB/wiki/Command-List#chat)**
+* **[Moderation](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)**
+* **[Todo Lists](https://github.com/ImPhantom/XDB/wiki/Command-List#todo-lists)**
+* **[Reputation](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)**
+* **[Warns](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)**
 
 ## Chat
 
@@ -97,6 +97,34 @@ Sets the bots avatar using any raw image url.
 
 ### ~logchannel `<text_channel_id>`
 Sets the logging channel for bans/message logging.
+
+## Reputation
+
+### ~rep
+Displays your reputation.
+
+### ~rep user `<user>`
+Displays another users reputation.
+
+### ~rep add `<user>`
+Increases the users reputation by 1. (Requires Administrator permission)
+
+### ~rep del `<user>`
+Decreases the users reputation by 1. (Requires Administrator permission)
+
+## Warns
+
+### ~warns
+Displays your current warnings.
+
+### ~warns `<user>`
+Displays another users warnings.
+
+### ~warn `<user>` `<reason>`
+Warns a user with a reason for logging.
+
+### ~removewarn `<user>` `<index>`
+Removes a warn from a user by index.
 
 
 
