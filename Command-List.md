@@ -1,7 +1,8 @@
 # XDB Command List
+This page contains a full list of all the commands that XDB provides.
 
-Here are the current modules (click these instead of scrolling the whole page)
 
+**Its much easier to find help by just clicking these links.**
 * **[Chat](https://github.com/ImPhantom/XDB/wiki/Command-List#chat)**
 * **[Moderation](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)**
 * **[Todo Lists](https://github.com/ImPhantom/XDB/wiki/Command-List#todo-lists)**
@@ -11,7 +12,7 @@ Here are the current modules (click these instead of scrolling the whole page)
 * **[Steam](https://github.com/ImPhantom/XDB/wiki/Command-List#steam)**
 * **[Math](https://github.com/ImPhantom/XDB/wiki/Command-List#math)**
 * **[Utility](https://github.com/ImPhantom/XDB/wiki/Command-List#utility)**
-* **[Remind (WIP)](https://github.com/ImPhantom/XDB/wiki/Command-List)**
+* **[Remind (WIP)](https://github.com/ImPhantom/XDB/wiki/Command-List#remind-wip)**
 
 ## Chat
 
