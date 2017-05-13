@@ -89,6 +89,9 @@ Makes the bot leave the guild.
 ## Self
 All of these commands require the bot owners permission, unless stated otherwise.
 
+### ~help
+Returns this command list.
+
 ### ~nick `<nickname>`
 Sets the bots nickname. (Requires Administrator permission)
 
