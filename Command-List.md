@@ -5,8 +5,12 @@ Here are the current modules (click these instead of scrolling the whole page)
 * **[Chat](https://github.com/ImPhantom/XDB/wiki/Command-List#chat)**
 * **[Moderation](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)**
 * **[Todo Lists](https://github.com/ImPhantom/XDB/wiki/Command-List#todo-lists)**
-* **[Reputation](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)**
-* **[Warns](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)**
+* **[Reputation](https://github.com/ImPhantom/XDB/wiki/Command-List#reputation)**
+* **[Warns](https://github.com/ImPhantom/XDB/wiki/Command-List#warns)**
+* **[Tags](https://github.com/ImPhantom/XDB/wiki/Command-List#tags)**
+* **[Steam](https://github.com/ImPhantom/XDB/wiki/Command-List#steam)**
+* **[Math](https://github.com/ImPhantom/XDB/wiki/Command-List#math)**
+* **[Remind (WIP)](https://github.com/ImPhantom/XDB/wiki/Command-List)**
 
 ## Chat
 
@@ -125,6 +129,58 @@ Warns a user with a reason for logging.
 
 ### ~removewarn `<user>` `<index>`
 Removes a warn from a user by index.
+
+## Tags
+
+### ~tag `<tag_name>`
+Returns the information for a tag in an embed.
+
+### ~tags
+Returns the list of tags.
+
+### ~addtag `<tag_name>` `<tag_content>`
+Adds a tag with the information. (Requires Administrator permission)
+
+### ~removetag `<tag_name>`
+Removes a tag. (Requires Administrator permission)
+
+## Steam
+
+### ~query `<ip:port>`
+Querys a source server for its information, and displays it in an embed.
+
+### ~players `<ip:port>`
+Returns a list of all players on a source server.
+
+## Math
+
+### ~ftc `<number>`
+Converts from fahrenheit to celsius.
+
+### ~ctf `<number>`
+Converts from celsius to fahrenheit.
+
+### ~add `<numbers>`
+Returns the sum of all the numbers.
+
+### ~subtract `<numbers>`
+Returns the output from subtracting all the numbers.
+
+### ~multiply `<numbers>`
+Returns the output from multiplying all the numbers.
+
+### ~divide `<numbers>`
+Returns the output from dividing all the numbers.
+
+## Utility
+
+### ~shorten `<long_link>`
+Shortens a link using the goo.gl shortener.
+
+### ~urban `<word/phrase>`
+Returns the urban dictionary definition for the word or phrase.
+
+
 
 
 
