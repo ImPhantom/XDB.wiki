@@ -1,5 +1,12 @@
 # XDB Command List
-This is a full command list, some commands are only usable by certain ranks/permissions
+
+Here are the current modules (click these instead of scrolling the whole page)
+
+=> [Chat](https://github.com/ImPhantom/XDB/wiki/Command-List#chat)
+=> [Moderation](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)
+=> [Todo Lists](https://github.com/ImPhantom/XDB/wiki/Command-List)
+=> [Reputation](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)
+=> [Moderation](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)
 
 ## Chat
 
@@ -14,6 +21,21 @@ Displays all available guild information.
 
 ### ~info
 Displays XDB's information.
+
+## Todo Lists
+All todo list commands are able to be used in DM's/Guild.
+
+### ~todo
+Displays your todo list.
+
+### ~todo add `<list_item>`
+Adds an item to your todo list.
+
+### ~todo del `<item_index>` (index = number in list)
+Removes an item from your todo list.
+
+### ~todo clear
+Clears your todo list.
 
 
 ## Moderation
