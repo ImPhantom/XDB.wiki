@@ -46,6 +46,9 @@ Clears your todo list.
 ## Moderation
 All commands in this module require the Administrator permission.
 
+### ~addmod `<user>`
+Adds a moderator to the active list of moderators.
+
 ### ~kick `<user>` `<reason>`_(optional)_
 Kicks the specified user, sends log to logging channel if set. DM's user with the reason they were kicked.
 
@@ -124,6 +127,7 @@ Increases the users reputation by 1. (Requires Administrator permission)
 Decreases the users reputation by 1. (Requires Administrator permission)
 
 ## Warns
+Commands in this module can only be used by Moderators.
 
 ### ~warns
 Displays your current warnings.
