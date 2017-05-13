@@ -10,6 +10,7 @@ Here are the current modules (click these instead of scrolling the whole page)
 * **[Tags](https://github.com/ImPhantom/XDB/wiki/Command-List#tags)**
 * **[Steam](https://github.com/ImPhantom/XDB/wiki/Command-List#steam)**
 * **[Math](https://github.com/ImPhantom/XDB/wiki/Command-List#math)**
+* **[Utility](https://github.com/ImPhantom/XDB/wiki/Command-List#utility)**
 * **[Remind (WIP)](https://github.com/ImPhantom/XDB/wiki/Command-List)**
 
 ## Chat
@@ -179,6 +180,11 @@ Shortens a link using the goo.gl shortener.
 
 ### ~urban `<word/phrase>`
 Returns the urban dictionary definition for the word or phrase.
+
+## Remind (WIP)
+
+### ~remind `<1d/1h/1m/1s>` `<reminder>`
+Sets a reminder, and reminds you with what you need to do.
 
 
 
