@@ -184,6 +184,9 @@ Returns the output from dividing all the numbers.
 ### ~shorten `<long_link>`
 Shortens a link using the goo.gl shortener.
 
+### ~google `<search_query>`
+Searches google and returns the top 3 results.
+
 ### ~urban `<word/phrase>`
 Returns the urban dictionary definition for the word or phrase.
 
