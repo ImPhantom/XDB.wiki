@@ -2,16 +2,16 @@ This page contains a full list of all the commands that XDB provides.
 
 
 **Its much easier to find help by just clicking these links.**
-* **[Chat](https://github.com/ImPhantom/XDB/wiki/Command-List#chat)**
-* **[Moderation](https://github.com/ImPhantom/XDB/wiki/Command-List#moderation)**
-* **[Todo Lists](https://github.com/ImPhantom/XDB/wiki/Command-List#todo-lists)**
-* **[Reputation](https://github.com/ImPhantom/XDB/wiki/Command-List#reputation)**
-* **[Warns](https://github.com/ImPhantom/XDB/wiki/Command-List#warns)**
-* **[Tags](https://github.com/ImPhantom/XDB/wiki/Command-List#tags)**
-* **[Steam](https://github.com/ImPhantom/XDB/wiki/Command-List#steam)**
-* **[Math](https://github.com/ImPhantom/XDB/wiki/Command-List#math)**
-* **[Utility](https://github.com/ImPhantom/XDB/wiki/Command-List#utility)**
-* **[Remind (WIP)](https://github.com/ImPhantom/XDB/wiki/Command-List#remind-wip)**
+* **[Chat](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#chat)**
+* **[Moderation](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#moderation)**
+* **[Todo Lists](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#todo-lists)**
+* **[Reputation](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#reputation)**
+* **[Warns](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#warns)**
+* **[Tags](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#tags)**
+* **[Steam](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#steam)**
+* **[Math](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#math)**
+* **[Utility](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#utility)**
+* **[Remind (WIP)](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#remind-wip)**
 
 ## Chat
 
