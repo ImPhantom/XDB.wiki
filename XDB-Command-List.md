@@ -1,4 +1,3 @@
-# XDB Command List
 This page contains a full list of all the commands that XDB provides.
 
 
