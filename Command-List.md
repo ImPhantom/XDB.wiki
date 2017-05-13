@@ -115,6 +115,9 @@ Displays your reputation.
 ### ~rep user `<user>`
 Displays another users reputation.
 
+### ~rep top
+Returns the top 10 reputations.
+
 ### ~rep add `<user>`
 Increases the users reputation by 1. (Requires Administrator permission)
 
