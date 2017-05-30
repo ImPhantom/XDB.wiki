@@ -7,6 +7,7 @@ This page contains a full list of all the commands that XDB provides.
 * **[Todo Lists](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#todo-lists)**
 * **[Reputation](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#reputation)**
 * **[Warns](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#warns)**
+* **[Muting](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#muting)**
 * **[Tags](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#tags)**
 * **[Steam](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#steam)**
 * **[Math](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#math)**
@@ -125,6 +126,15 @@ Increases the users reputation by 1. (Requires Administrator permission)
 
 ### ~rep del `<user>`
 Decreases the users reputation by 1. (Requires Administrator permission)
+
+## Muting
+Commands in this module can only be used by Moderators.
+
+### ~mute `<user>` `1s/1m/1h/1d` `<reason>
+Mutes a user for however long.
+
+### ~unmute `<user>`
+Unmutes a user.
 
 ## Warns
 Commands in this module can only be used by Moderators.
