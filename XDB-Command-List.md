@@ -25,6 +25,9 @@ If you specify a user, the bot will provide the specified users information, (*)
 ### ~guild
 Displays all available guild information.
 
+### ~ping
+Displays the roundtrip latency of the websocket.
+
 ### ~info
 Displays XDB's information.
 
