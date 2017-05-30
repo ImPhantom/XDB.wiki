@@ -12,7 +12,7 @@ This page contains a full list of all the commands that XDB provides.
 * **[Steam](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#steam)**
 * **[Math](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#math)**
 * **[Utility](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#utility)**
-* **[Remind (WIP)](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#remind)**
+* **[Remind](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#remind)**
 
 ## Chat
 
