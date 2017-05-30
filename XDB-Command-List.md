@@ -12,7 +12,7 @@ This page contains a full list of all the commands that XDB provides.
 * **[Steam](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#steam)**
 * **[Math](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#math)**
 * **[Utility](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#utility)**
-* **[Remind (WIP)](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#remind-wip)**
+* **[Remind (WIP)](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#remind)**
 
 ## Chat
 
@@ -210,7 +210,7 @@ Searches google and returns the top 3 results.
 ### ~urban `<word/phrase>`
 Returns the urban dictionary definition for the word or phrase.
 
-## Remind (WIP)
+## Remind
 
 ### ~remind `<1d/1h/1m/1s>` `<reminder>`
 Sets a reminder, and reminds you with what you need to do.
