@@ -43,6 +43,9 @@ Adds an item to your todo list.
 ### ~todo del `<item_index>` (index = number in list)
 Removes an item from your todo list.
 
+### ~todo edit `<item_index>` (index = number in list) `<new_list_item>`
+Removes an item from your todo list.
+
 ### ~todo clear
 Clears your todo list.
 
