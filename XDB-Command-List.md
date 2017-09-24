@@ -4,10 +4,9 @@ This page contains a full list of all the commands that XDB provides.
 **Its much easier to find help by just clicking these links.**
 * **[Chat](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#chat)**
 * **[Moderation](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#moderation)**
+* **[Administration](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#administration)**
 * **[Todo Lists](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#todo-lists)**
-* **[Reputation](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#reputation)**
 * **[Warns](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#warns)**
-* **[Muting](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#muting)**
 * **[Tags](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#tags)**
 * **[Steam](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#steam)**
 * **[Math](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#math)**
@@ -15,6 +14,9 @@ This page contains a full list of all the commands that XDB provides.
 * **[Remind](https://github.com/ImPhantom/XDB/wiki/XDB-Command-List#remind)**
 
 ## Chat
+
+### ~help
+Returns this command list.
 
 ### ~8ball `<question>`
 Asks the 8ball a question, and gives you the result.
@@ -50,35 +52,30 @@ Removes an item from your todo list.
 Clears your todo list.
 
 
-## Moderation
-All commands in this module require the Administrator permission.
+## Moderation 
+All commands in this module require the user to have the "XDB Administrator" role.
 
-### ~addmod `<user>`
-Adds a moderator to the active list of moderators.
-
-### ~kick `<user>` `<reason>`_(optional)_
+### ~kick `<user>` `<reason>`
 Kicks the specified user, sends log to logging channel if set. DM's user with the reason they were kicked.
 
-### ~ban `<user>` `<reason>`_(optional)_
-Bans the specified user, sends log to logging channel if set. DM's user with the reason they were banned.
+### ~tempban `<user>` `1m/1h/1d/1w` `<reason>`
+Temporarily bans the specified user, sends log to logging channel if set. DM's user with the reason they were banned.
+
+### ~mute `<user>` `1s/1m/1h/1d` `<reason>`
+Mutes a user for however long.
+
+### ~unmute `<user>`
+Unmutes a user.
 
 ### ~clean `<number>` (Limit: 100)
 Cleans up the specified number of messages from chat.
 
-### ~clean user `<user>` `<number>`_(optional)_
-Cleans up an amount of a certain users messages.
 
-### ~cleanup bot `<number>`
-Cleans up bot messages from the channel.
+## Administration
+All commands in this module require the user to have the "Administrator" guild permission.
 
-### ~filters
-Displays the current list of blacklisted words.
-
-### ~addword `<word/string>`
-Adds a word/string to the blacklist.
-
-### ~delword `<word/string>`
-Removes a word/string from the blacklist.
+### ~ban `<user>` `1m/1h/1d/1w` `<reason>`
+Bans the specified user, sends log to logging channel if set. DM's user with the reason they were banned.
 
 ### ~ignore `<text_channel_id>`
 Ignores a text channel from any filters/logging.
@@ -95,11 +92,9 @@ Sets the welcome message. (if enabled)
 ### ~leave
 Makes the bot leave the guild.
 
+
 ## Self
 All of these commands require the bot owners permission, unless stated otherwise.
-
-### ~help
-Returns this command list.
 
 ### ~nick `<nickname>`
 Sets the bots nickname. (Requires Administrator permission)
@@ -113,34 +108,11 @@ Sets the bots presence.
 ### ~avatar `<image_url>`
 Sets the bots avatar using any raw image url.
 
+### ~username `<string>`
+Sets the bots avatar using any raw image url.
+
 ### ~logchannel `<text_channel_id>`
 Sets the logging channel for bans/message logging.
-
-## Reputation
-
-### ~rep
-Displays your reputation.
-
-### ~rep user `<user>`
-Displays another users reputation.
-
-### ~rep top
-Returns the top 10 reputations.
-
-### ~rep add `<user>`
-Increases the users reputation by 1. (Requires Administrator permission)
-
-### ~rep del `<user>`
-Decreases the users reputation by 1. (Requires Administrator permission)
-
-## Muting
-Commands in this module can only be used by Moderators.
-
-### ~mute `<user>` `1s/1m/1h/1d` `<reason>`
-Mutes a user for however long.
-
-### ~unmute `<user>`
-Unmutes a user.
 
 ## Warns
 Commands in this module can only be used by Moderators.
@@ -166,18 +138,24 @@ Returns the information for a tag in an embed.
 Returns the list of tags.
 
 ### ~addtag `<tag_name>` `<tag_content>`
-Adds a tag with the information. (Requires Administrator permission)
+Adds a tag with the information. (Requires Guild Administrator permission)
+
+### ~edittag `<tag_name>` `<tag_content>`
+Edits a specified a tag with new content. (Requires Guild Administrator permission)
 
 ### ~removetag `<tag_name>`
-Removes a tag. (Requires Administrator permission)
+Removes a tag. (Requires Guild Administrator permission)
 
 ## Steam
 
 ### ~query `<ip:port>`
 Querys a source server for its information, and displays it in an embed.
 
-### ~players `<ip:port>`
-Returns a list of all players on a source server.
+### ~steamuser `<steam32 id, steam64 id, url link, vanity name>`
+Returns information about a specified steam user.
+
+### ~steamgame `<steam game name>` (quite buggy)
+Returns information about a specified steam game.
 
 ## Math
 
