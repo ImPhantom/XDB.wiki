@@ -61,7 +61,7 @@ Kicks the specified user, sends log to logging channel if set. DM's user with th
 ### ~tempban `<user>` `1m/1h/1d/1w` `<reason>`
 Temporarily bans the specified user, sends log to logging channel if set. DM's user with the reason they were banned.
 
-### ~mute `<user>` `1s/1m/1h/1d` `<reason>`
+### ~mute `<user>` `1s/1m/1h/1d` `<text/voice/both>` `<reason>`
 Mutes a user for however long.
 
 ### ~unmute `<user>`
